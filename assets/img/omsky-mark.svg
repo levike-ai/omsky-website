@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>Om Sky Limited mark</title>
+  <defs>
+    <mask id="jaw"><rect width="64" height="64" fill="#fff"/><rect x="29.2" y="18" width="5.6" height="10.5" rx="1" fill="#000"/></mask>
+  </defs>
+  <g stroke="#C9A23F" stroke-width="4.6" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M7 31 L32 9 L57 31"/>
+    <path d="M17 27 V54 H26"/>
+    <path d="M47 27 V54 H38"/>
+  </g>
+  <g fill="#C9A23F" mask="url(#jaw)">
+    <circle cx="32" cy="29" r="9"/>
+    <rect x="28.6" y="32" width="6.8" height="24" rx="1.2"/>
+  </g>
+</svg>
