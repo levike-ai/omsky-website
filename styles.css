@@ -213,9 +213,11 @@ textarea{resize:vertical}
 .about-text p:not(.eyebrow){color:#d8d2c4;font-size:1.05rem;margin-top:16px}
 .about-side{background:var(--black);border:1px solid rgba(201,162,63,.3);border-radius:var(--r);padding:30px}
 .about-side>p{color:var(--muted);margin-top:10px}
-.cert-badge{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;border:1px solid var(--gold);border-radius:var(--r);padding:28px 20px;margin-bottom:28px;background:rgba(201,162,63,.08);color:var(--cream)}
-.cert-label{text-transform:uppercase;letter-spacing:.18em;font-size:.74rem;font-weight:700;color:var(--muted)}
-.cert-badge strong{font-family:var(--serif);font-size:2.8rem;line-height:1;color:var(--gold);letter-spacing:.06em}
+.about-points{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:28px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.about-points li{text-align:center;display:flex;flex-direction:column;gap:6px}
+.about-points strong{font-family:var(--serif);font-size:1.9rem;line-height:1.1;color:var(--gold)}
+.about-points span{font-size:.82rem;color:var(--muted);line-height:1.3}
+@media (max-width:359px){.about-side{padding:22px 16px}.about-points strong{font-size:1.5rem}.about-points{gap:6px}}
 .hours{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
 @media (min-width:980px){
   .about{grid-template-columns:1.2fr .8fr;gap:70px}
@@ -232,4 +234,23 @@ textarea{resize:vertical}
 }
 @media (max-width:359px){
   .mobile-bar a{font-size:.85rem;padding:0 2px}
+}
+
+/* header with the additional Quote Check link */
+@media (min-width:980px){
+  .header-inner{gap:12px}
+  .brand,.header-call{flex-shrink:0}
+  .brand-name,.header-call,.nav a{white-space:nowrap}
+  .nav{gap:16px}
+  .nav a:not(.btn){font-size:.9rem}
+  .header-call{margin-left:0}
+  .nav a.btn{padding-left:16px;padding-right:16px}
+}
+@media (min-width:980px) and (max-width:1239px){
+  .nav{gap:12px}
+  .nav a:not(.btn){font-size:.85rem}
+  .header-call span{display:none}
+}
+@media (min-width:1240px){
+  .nav{gap:22px}
 }
