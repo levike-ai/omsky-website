@@ -21,6 +21,20 @@
   document.getElementById('wa-send').addEventListener('click',function(){var d=collect();if(!d)return;
     window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Hi Om & Sky Limited, quote request.\n'+body(d)),'_blank','noopener')});
 
+  var reviewToggle=document.getElementById('reviews-toggle'), reviewButton=reviewToggle.querySelector('button');
+  var extraReviews=[].slice.call(document.querySelectorAll('.review-extra'));
+  extraReviews.forEach(function(c){c.hidden=true});
+  reviewToggle.hidden=false;
+  reviewButton.addEventListener('click',function(){
+    var open=reviewButton.getAttribute('aria-expanded')!=='true';
+    extraReviews.forEach(function(c){c.hidden=!open});
+    reviewButton.setAttribute('aria-expanded',String(open));
+    reviewButton.textContent=open?'Show fewer reviews':'Show more reviews';
+    if(open && extraReviews[0]) extraReviews[0].focus({preventScroll:true});
+    if(open && extraReviews[0]) extraReviews[0].scrollIntoView({block:'nearest'});
+    if(!open) reviewButton.focus({preventScroll:true});
+  });
+
   var lb=document.getElementById('lightbox'), lbi=lb.querySelector('img');
   document.querySelectorAll('.gallery button').forEach(function(b){b.addEventListener('click',function(){lbi.src=b.dataset.full;lbi.alt=b.querySelector('img').alt;lb.hidden=false})});
   lb.addEventListener('click',function(e){if(e.target!==lbi)lb.hidden=true});

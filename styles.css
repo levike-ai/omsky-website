@@ -280,3 +280,9 @@ textarea{resize:vertical}
  .reviews-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 }
 @media (max-width:359px){.review-card{padding:20px 16px}}
+
+.reviews-grid .review-card[hidden],.reviews-toggle[hidden]{display:none}
+.reviews-toggle{margin-top:28px;text-align:center}
+.reviews-toggle .btn{white-space:normal;max-width:100%}
+.reviews-toggle + .reviews-more{margin-top:14px}
+.review-extra:focus{outline:2px solid var(--gold);outline-offset:3px}
