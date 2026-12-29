@@ -204,3 +204,28 @@ textarea{resize:vertical}
   .footer-links{justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* about */
+.about{display:grid;gap:40px;align-items:center}
+.about-text h2{margin-bottom:24px}
+.about-text p:not(.eyebrow){color:#d8d2c4;font-size:1.05rem;margin-top:16px}
+.about-side{background:var(--black);border:1px solid rgba(201,162,63,.3);border-radius:var(--r);padding:30px}
+.about-side>p{color:var(--muted);margin-top:10px}
+.cert-badge{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;border:1px solid var(--gold);border-radius:var(--r);padding:28px 20px;margin-bottom:28px;background:rgba(201,162,63,.08);color:var(--cream)}
+.cert-label{text-transform:uppercase;letter-spacing:.18em;font-size:.74rem;font-weight:700;color:var(--muted)}
+.cert-badge strong{font-family:var(--serif);font-size:2.8rem;line-height:1;color:var(--gold);letter-spacing:.06em}
+.hours{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+@media (min-width:980px){
+  .about{grid-template-columns:1.2fr .8fr;gap:70px}
+}
+@media (min-width:1080px){
+  .cards{grid-template-columns:repeat(4,1fr)}
+}
+
+@media (max-width:979px){
+  .hero-shade{background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.72) 35%,rgba(8,8,8,.96) 100%)}
+  .mobile-bar a{text-align:center;padding:0 4px}
+}
+@media (max-width:359px){
+  .mobile-bar a{font-size:.85rem;padding:0 2px}
+}

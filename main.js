@@ -5,7 +5,7 @@
   nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');t.setAttribute('aria-expanded','false')}});
   document.getElementById('year').textContent=new Date().getFullYear();
 
-  // preselect service from links like data-service="Quote Check"
+  // preselect service from links like data-service="Painting"
   document.querySelectorAll('[data-service]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('f-service').value=a.dataset.service})});
 
   var f=document.getElementById('quote-form'), err=document.getElementById('form-error');
