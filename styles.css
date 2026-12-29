@@ -115,6 +115,8 @@ h3{font-size:1.14rem;font-weight:700}
 .gallery figcaption{position:absolute;left:10px;bottom:10px;background:rgba(10,10,10,.78);color:var(--cream);font-size:.78rem;font-weight:600;padding:4px 10px;border-radius:999px;pointer-events:none}
 
 /* why */
+.trust-badge{display:inline-block;font-size:.9rem;font-weight:700;color:var(--gold2);background:rgba(201,162,63,.1);border:1px solid rgba(201,162,63,.55);border-radius:999px;padding:2px 12px;line-height:1.5;margin-right:6px;vertical-align:middle}
+.why-list .ph{max-width:100%}
 .why{display:grid;gap:40px;align-items:center}
 .why-badge{max-width:360px;margin:0 auto}
 .why-badge img{border-radius:28px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(201,162,63,.25)}
@@ -192,7 +194,7 @@ textarea{resize:vertical}
   .hero{align-items:center}
   .hero-inner{padding-bottom:90px}
   .hero-shade{background:linear-gradient(90deg,rgba(5,5,5,.92) 0%,rgba(5,5,5,.7) 42%,rgba(5,5,5,.15) 75%),linear-gradient(180deg,transparent 70%,rgba(8,8,8,.9))}
-  .cards{grid-template-columns:repeat(3,1fr);gap:20px}
+  .cards{grid-template-columns:repeat(2,1fr);gap:20px}
   .steps{grid-template-columns:repeat(4,1fr)}
   .steps li:not(:last-child)::after{content:"";position:absolute;top:44px;right:-14px;width:12px;height:2px;background:var(--gold)}
   .qc{grid-template-columns:1.2fr .8fr;gap:70px}
@@ -220,6 +222,8 @@ textarea{resize:vertical}
 }
 @media (min-width:1080px){
   .cards{grid-template-columns:repeat(4,1fr)}
+  /* Ten services: two full rows of four, then two wider cards that fill the last row */
+  .cards>.card:nth-last-child(-n+2):nth-child(n+9){grid-column:span 2}
 }
 
 @media (max-width:979px){
