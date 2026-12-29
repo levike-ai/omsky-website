@@ -19,7 +19,7 @@
   f.addEventListener('submit',function(e){e.preventDefault();var d=collect();if(!d)return;
     location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Quote request: '+d.service+' - '+d.name)+'&body='+encodeURIComponent(body(d)+'\n\n(I will attach a few photos of the space.)')});
   document.getElementById('wa-send').addEventListener('click',function(){var d=collect();if(!d)return;
-    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Hi Om Sky Limited, quote request.\n'+body(d)),'_blank','noopener')});
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Hi Om & Sky Limited, quote request.\n'+body(d)),'_blank','noopener')});
 
   var lb=document.getElementById('lightbox'), lbi=lb.querySelector('img');
   document.querySelectorAll('.gallery button').forEach(function(b){b.addEventListener('click',function(){lbi.src=b.dataset.full;lbi.alt=b.querySelector('img').alt;lb.hidden=false})});
