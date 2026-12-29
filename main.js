@@ -21,22 +21,55 @@
   document.getElementById('wa-send').addEventListener('click',function(){var d=collect();if(!d)return;
     window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Hi Om & Sky Limited, quote request.\n'+body(d)),'_blank','noopener')});
 
-  var reviewToggle=document.getElementById('reviews-toggle'), reviewButton=reviewToggle.querySelector('button');
-  var extraReviews=[].slice.call(document.querySelectorAll('.review-extra'));
-  extraReviews.forEach(function(c){c.hidden=true});
+  var reviewToggle=document.getElementById('reviews-toggle');
+  var reviewMore=document.getElementById('reviews-show-more');
+  var reviewFewer=document.getElementById('reviews-show-fewer');
+  var reviewCount=document.getElementById('reviews-count');
+  var reviewCards=[].slice.call(document.querySelectorAll('#reviews-grid .review-card'));
+  var reviewShown=6;
+  function renderReviews(){
+    reviewCards.forEach(function(c,i){c.hidden=i>=reviewShown;});
+    reviewMore.hidden=reviewShown>=reviewCards.length;
+    reviewFewer.hidden=reviewShown<=6;
+    reviewCount.textContent='Showing '+reviewShown+' of '+reviewCards.length+' reviews';
+  }
   reviewToggle.hidden=false;
-  reviewButton.addEventListener('click',function(){
-    var open=reviewButton.getAttribute('aria-expanded')!=='true';
-    extraReviews.forEach(function(c){c.hidden=!open});
-    reviewButton.setAttribute('aria-expanded',String(open));
-    reviewButton.textContent=open?'Show fewer reviews':'Show more reviews';
-    if(open && extraReviews[0]) extraReviews[0].focus({preventScroll:true});
-    if(open && extraReviews[0]) extraReviews[0].scrollIntoView({block:'nearest'});
-    if(!open) reviewButton.focus({preventScroll:true});
+  renderReviews();
+  reviewMore.addEventListener('click',function(){
+    var first=reviewShown;
+    reviewShown=Math.min(reviewShown+12,reviewCards.length);
+    renderReviews();
+    if(reviewCards[first]){
+      reviewCards[first].focus({preventScroll:true});
+      reviewCards[first].scrollIntoView({block:'nearest'});
+    }
+  });
+  reviewFewer.addEventListener('click',function(){
+    reviewShown=6;renderReviews();
+    document.getElementById('reviews').scrollIntoView({block:'start'});
+    reviewMore.focus({preventScroll:true});
   });
 
-  var lb=document.getElementById('lightbox'), lbi=lb.querySelector('img');
-  document.querySelectorAll('.gallery button').forEach(function(b){b.addEventListener('click',function(){lbi.src=b.dataset.full;lbi.alt=b.querySelector('img').alt;lb.hidden=false})});
-  lb.addEventListener('click',function(e){if(e.target!==lbi)lb.hidden=true});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.hidden=true});
+  var lb=document.getElementById('lightbox'), lbi=lb.querySelector('img'), lbClose=lb.querySelector('.lb-close'), lbTrigger=null;
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.gallery button[data-full], .review-photos button[data-full]');
+    if(!b)return;
+    lbTrigger=b;
+    lbi.src=b.dataset.full;lbi.alt=b.querySelector('img').alt;
+    lb.hidden=false;document.body.classList.add('lightbox-open');
+    lbClose.focus({preventScroll:true});
+  });
+  function closeLightbox(){
+    if(lb.hidden)return;
+    lb.hidden=true;document.body.classList.remove('lightbox-open');
+    lbi.removeAttribute('src');
+    if(lbTrigger)lbTrigger.focus({preventScroll:true});
+    lbTrigger=null;
+  }
+  lb.addEventListener('click',function(e){if(e.target!==lbi)closeLightbox();});
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden)return;
+    if(e.key==='Escape')closeLightbox();
+    if(e.key==='Tab'){e.preventDefault();lbClose.focus({preventScroll:true});}
+  });
 })();
