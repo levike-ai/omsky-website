@@ -390,3 +390,14 @@ textarea{resize:vertical}
   .hero-video-card{width:min(300px,78vw)}
   .hero-inner{padding-top:32px;padding-bottom:40px}
 }
+
+/* narrated hero controls */
+.hero-video{display:block}
+.hero-sound{display:flex;align-items:center;justify-content:center;gap:9px;width:calc(100% - 24px);min-height:46px;margin:8px 12px 2px;padding:10px 16px;border:0;border-radius:12px;background:var(--gold,#c9a23f);color:#111216;font:700 16px/1.2 Manrope,Arial,sans-serif;cursor:pointer;box-sizing:border-box}
+.hero-sound:hover{filter:brightness(1.08)}
+.hero-sound:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hero-sound svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hero-sound .sound-on-icon{display:none}
+.hero-sound[aria-pressed="true"] .sound-on-icon{display:block}
+.hero-sound[aria-pressed="true"] .sound-off-icon{display:none}
+.hero-transcript{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

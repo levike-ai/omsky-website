@@ -11,6 +11,27 @@
     var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)');
     if(rm&&rm.matches){heroVideo.removeAttribute('autoplay');heroVideo.pause();}
     else{var pp=heroVideo.play();if(pp&&pp.catch)pp.catch(function(){});}
+    var sound=document.getElementById('hero-sound');
+    if(sound){
+      var syncSound=function(){
+        var on=!heroVideo.muted&&heroVideo.volume>0;
+        sound.setAttribute('aria-pressed',on?'true':'false');
+        sound.setAttribute('aria-label',on?'Mute — turn off video narration':'Sound on — turn on video narration');
+        sound.querySelector('span').textContent=on?'Mute':'Sound on';
+      };
+      sound.addEventListener('click',function(){
+        var turnOn=heroVideo.muted||heroVideo.volume===0;
+        heroVideo.muted=!turnOn;
+        if(turnOn){
+          heroVideo.volume=1;
+          var playing=heroVideo.play();
+          if(playing&&playing.catch)playing.catch(function(){heroVideo.muted=true;syncSound();});
+        }
+        syncSound();
+      });
+      heroVideo.addEventListener('volumechange',syncSound);
+      syncSound();
+    }
   }
 
   // subtle reveal on scroll
