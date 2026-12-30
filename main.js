@@ -3,6 +3,30 @@
   var t=document.querySelector('.nav-toggle'), nav=document.getElementById('nav');
   t.addEventListener('click',function(){var o=nav.classList.toggle('open');t.setAttribute('aria-expanded',o)});
   nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');t.setAttribute('aria-expanded','false')}});
+
+  // hero showreel: stay paused (poster shown) when the visitor prefers reduced motion
+  var heroVideo=document.querySelector('.hero-video');
+  if(heroVideo){
+    heroVideo.muted=true;
+    var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)');
+    if(rm&&rm.matches){heroVideo.removeAttribute('autoplay');heroVideo.pause();}
+    else{var pp=heroVideo.play();if(pp&&pp.catch)pp.catch(function(){});}
+  }
+
+  // subtle reveal on scroll
+  document.documentElement.classList.add('js');
+  var revealEls=[].slice.call(document.querySelectorAll('.section-head, .card, .steps li, .about-text, .about-side, .featured-project, .gallery figure, .why-badge, .why-list, .review-card, .qc-text, .faq details, .contact-info, .form'));
+  if('IntersectionObserver' in window && !(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){
+    var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{rootMargin:'0px 0px -6% 0px',threshold:0.05});
+    revealEls.forEach(function(el){
+      var r=el.getBoundingClientRect();
+      if(r.top < window.innerHeight*0.95){el.classList.add('in');}
+      el.classList.add('reveal');io.observe(el);
+    });
+    // safety: never leave content hidden
+    setTimeout(function(){revealEls.forEach(function(el){el.classList.add('in')})},4000);
+  }
+
   document.getElementById('year').textContent=new Date().getFullYear();
 
   // preselect service from links like data-service="Quote Check"
