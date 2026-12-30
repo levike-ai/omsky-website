@@ -301,7 +301,7 @@ textarea{resize:vertical}
 .review-card blockquote p{color:#dcdde1;font-size:.98rem}
 .review-meta{border-top:1px solid var(--line-d);padding-top:16px;color:var(--on-dark2);font-size:.86rem;line-height:1.6}
 .review-meta .review-author{color:var(--on-dark);font-weight:700;font-size:1rem}
-.review-source a{color:var(--gold2)}
+.review-source{color:var(--gold2)}
 .reviews-more{margin-top:36px;text-align:center}
 .reviews-more .btn{white-space:normal;max-width:100%}
 @media (min-width:640px){.reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
