@@ -1,0 +1,11 @@
+packages:
+  - name: chat
+    functions:
+      - name: api
+        runtime: nodejs:22
+        web: true
+        limits:
+          timeout: 30000
+          memory: 256
+        annotations:
+          web-custom-options: true

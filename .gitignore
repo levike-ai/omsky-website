@@ -1,2 +1,5 @@
 preview/
 NOTES.md
+functions/.env
+functions/.deployed
+functions/dist/

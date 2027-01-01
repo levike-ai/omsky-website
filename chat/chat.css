@@ -1,0 +1,89 @@
+/* Om & Sky Limited — chat widget */
+.oc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.oc-launcher{position:fixed;right:22px;bottom:22px;z-index:70;display:none;align-items:center;gap:9px;min-height:54px;padding:0 20px 0 16px;border-radius:999px;border:none;background:var(--gold,#c9a24a);color:#141414;font:700 1rem var(--font,system-ui);cursor:pointer;box-shadow:0 14px 34px -12px rgba(0,0,0,.55)}
+.oc-launcher:hover{background:var(--gold2,#e2bf6a)}
+.oc-launcher svg,.oc-bar-btn svg{width:24px;height:24px;fill:currentColor}
+.oc-launcher:focus-visible,.oc-panel button:focus-visible,.oc-panel a:focus-visible,.oc-panel input:focus-visible,.oc-panel textarea:focus-visible,.oc-bar-btn:focus-visible{outline:3px solid #8f6f22;outline-offset:2px}
+
+.oc-panel{position:fixed;z-index:90;right:22px;bottom:90px;width:min(390px,calc(100vw - 32px));height:min(640px,calc(100vh - 120px));display:flex;flex-direction:column;background:#fff;color:#15171c;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px -24px rgba(0,0,0,.55);border:1px solid #e6e3dc;font-family:var(--font,system-ui);font-size:15px;line-height:1.45}
+.oc-panel[hidden]{display:none}
+.oc-head{display:flex;align-items:center;gap:10px;padding:12px 12px 12px 14px;background:#0f1115;color:#f4f3ef}
+.oc-head img{border-radius:8px;flex:none}
+.oc-head-text{flex:1;min-width:0}
+.oc-title{font-weight:800;letter-spacing:-.01em}
+.oc-sub{font-size:.78rem;color:#b9bcc4;display:flex;align-items:center;gap:6px}
+.oc-dot{width:8px;height:8px;border-radius:50%;background:#4cc46a;display:inline-block}
+.oc-callback-top{flex:none;background:transparent;border:1px solid rgba(226,191,106,.7);color:#e2bf6a;border-radius:999px;padding:6px 10px;font:700 .74rem var(--font,system-ui);cursor:pointer;white-space:nowrap}
+.oc-callback-top:hover{background:rgba(226,191,106,.12)}
+.oc-close{flex:none;width:36px;height:36px;border-radius:50%;border:none;background:transparent;color:#f4f3ef;cursor:pointer;display:grid;place-items:center}
+.oc-close:hover{background:rgba(255,255,255,.1)}
+.oc-close svg{width:20px;height:20px;fill:currentColor}
+
+.oc-body{flex:1;overflow-y:auto;padding:14px;background:#f6f5f2;display:flex;flex-direction:column;gap:10px}
+.oc-body[hidden]{display:none}
+.oc-log{display:flex;flex-direction:column;gap:8px}
+.oc-msg{max-width:86%;padding:9px 12px;border-radius:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.oc-bot{align-self:flex-start;background:#fff;border:1px solid #e6e3dc;border-bottom-left-radius:4px}
+.oc-user{align-self:flex-end;background:#0f1115;color:#f4f3ef;border-bottom-right-radius:4px}
+.oc-typing{letter-spacing:2px;color:#6b6f78}
+.oc-chips{display:flex;flex-wrap:wrap;gap:7px}
+.oc-chip{border:1.5px solid #c9a24a;background:#fff;color:#15171c;border-radius:999px;padding:7px 12px;font:600 .86rem var(--font,system-ui);cursor:pointer}
+.oc-chip:hover{background:#f3ead2}
+
+.oc-summary-title{font-weight:800;margin-bottom:6px}
+.oc-summary{list-style:none;margin:0 0 10px;padding:10px 12px;background:#fff;border:1px solid #e6e3dc;border-radius:12px;font-size:.88rem;display:grid;gap:3px}
+.oc-consent-box,.oc-result{background:#f3ead2;border:1px solid rgba(201,162,74,.6);border-radius:14px;padding:12px}
+.oc-consent{display:flex;gap:8px;align-items:flex-start;font-size:.84rem;margin:6px 0}
+.oc-consent input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:#8f6f22}
+.oc-consent a{color:#8f6f22;font-weight:700}
+.oc-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.oc-btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 14px;border-radius:10px;border:1.5px solid rgba(15,17,21,.18);background:#fff;color:#15171c;font:700 .9rem var(--font,system-ui);cursor:pointer;text-decoration:none}
+.oc-btn-gold{background:#c9a24a;border-color:#c9a24a;color:#141414}
+.oc-btn-wa{background:#1f8f4e;border-color:#1f8f4e;color:#fff}
+.oc-btn[disabled]{opacity:.6;cursor:default}
+.oc-error{color:#a12020;font-size:.85rem;font-weight:600;margin:4px 0}
+.oc-note{font-size:.82rem;color:#4d515b;margin:6px 0 0}
+
+.oc-input{display:flex;gap:8px;padding:10px 12px;border-top:1px solid #e6e3dc;background:#fff}
+.oc-input[hidden]{display:none}
+.oc-input input[name=message]{flex:1;min-width:0;border:1.5px solid #e6e3dc;border-radius:12px;padding:10px 12px;font:inherit;font-size:16px}
+.oc-input input[name=message]:focus{border-color:#c9a24a;outline:none}
+.oc-hp{position:absolute!important;left:-10000px!important;width:1px;height:1px;opacity:0}
+.oc-send{width:46px;height:46px;border-radius:12px;border:none;background:#c9a24a;color:#141414;cursor:pointer;display:grid;place-items:center;flex:none}
+.oc-send svg{width:22px;height:22px;fill:currentColor}
+.oc-foot{padding:6px 12px 8px;font-size:.72rem;color:#6b6f78;background:#fff;text-align:center}
+.oc-foot a{color:#8f6f22}
+
+.oc-callback{flex:1;overflow-y:auto;padding:16px;background:#f6f5f2;display:flex;flex-direction:column;gap:10px}
+.oc-callback[hidden]{display:none}
+.oc-callback h3{font-size:1.1rem}
+.oc-callback label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:.88rem}
+.oc-callback label.oc-consent{flex-direction:row;font-weight:500}
+.oc-callback input:not([type=checkbox]),.oc-callback textarea{border:1.5px solid #e6e3dc;border-radius:10px;padding:10px 12px;font:inherit;font-size:16px;background:#fff}
+
+/* mobile: chat lives in the bottom bar as a 4th item */
+.mobile-bar.oc-has-chat{grid-template-columns:1fr 1fr 1fr 1.25fr}
+.oc-bar-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;height:60px;border:none;border-right:1px solid rgba(255,255,255,.09);background:transparent;color:#e2bf6a;font:700 .8rem var(--font,system-ui);cursor:pointer}
+.oc-bar-btn svg{width:20px;height:20px}
+@media (max-width:639px){
+  .oc-panel{left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom));width:100%;height:min(78vh,calc(100dvh - 60px - env(safe-area-inset-bottom) - 64px));border-radius:18px 18px 0 0;border-bottom:none}
+  .oc-launcher{display:none!important}
+}
+@media (min-width:640px){
+  .oc-launcher{display:inline-flex}
+  .oc-bar-btn{display:none}
+}
+@media (prefers-reduced-motion:no-preference){
+  .oc-panel{animation:oc-in .18s ease-out}
+  @keyframes oc-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+}
+
+/* overrides for the site's global form styles (dark inputs, light labels) */
+.oc-panel label{color:#15171c;font-weight:600}
+.oc-panel input:not([type=checkbox]),.oc-panel textarea{width:100%;color:#15171c;background:#fff;border:1.5px solid #d9d5cb;border-radius:10px}
+.oc-panel input[type=checkbox]{width:18px;height:18px;padding:0;flex:none;background:#fff;accent-color:#8f6f22}
+.oc-panel .oc-input input[name=message]{border-radius:12px}
+.oc-panel .oc-hp{width:1px!important}
+.oc-consent span{color:#15171c}
+.oc-foot a{white-space:nowrap}
+.oc-sub{white-space:nowrap}

@@ -1,0 +1,144 @@
+{
+  "company": "Om & Sky Limited",
+  "slogan": "Built Right. Built to Last.",
+  "summary": "Om & Sky Limited is a London-based renovation company with over 18 years of experience across multiple trades. One team handles full home or business renovations, from start to finish, for domestic and commercial clients.",
+  "experience": "Over 18 years of experience across multiple trades.",
+  "warranty": "2-year warranty on our work. Warranty terms should be discussed with the team before a project begins.",
+  "reviews": "Rated 5/5 from 54 reviews — feedback from real customers.",
+  "gasSafe": "Gas Safe registered for gas work. The Gas Safe registration number is not published on the website; do not guess it, offer a callback if asked.",
+  "contact": {
+    "phone": "07453 278554",
+    "phoneIntl": "+44 7453 278554",
+    "whatsapp": "https://wa.me/447453278554",
+    "email": "omskylimited@yahoo.co.uk",
+    "hours": "The contact line is available 24/7."
+  },
+  "services": [
+    {
+      "name": "Full-scale renovations (domestic and commercial)",
+      "description": "One team handles a full home or business renovation from start to finish."
+    },
+    {
+      "name": "Kitchen installations",
+      "description": "Kitchens designed and installed around how the customer cooks and lives, for homes and businesses."
+    },
+    {
+      "name": "Bathroom installations",
+      "description": "Bathrooms planned around the space, layout, finishes and daily routine."
+    },
+    {
+      "name": "Interior decorating",
+      "description": "Colours, textures and finishes brought together for homes and commercial spaces."
+    },
+    {
+      "name": "Painting",
+      "description": "Painting for a single room or the finishing touches on a full renovation."
+    },
+    {
+      "name": "Flooring",
+      "description": "Flooring chosen to suit how the space is used, from bedrooms to shop floors."
+    },
+    {
+      "name": "Carpentry",
+      "description": "Carpentry tailored to the space, as a single project or part of a wider renovation."
+    },
+    {
+      "name": "Plumbing",
+      "description": "Plumbing work for homes and businesses, including kitchens and bathrooms."
+    },
+    {
+      "name": "Electrical works",
+      "description": "Electrical work on its own or as part of a full renovation."
+    },
+    {
+      "name": "Gas works",
+      "description": "Installation, servicing and repair of boilers and gas appliances, and gas pipework. Gas Safe registered."
+    },
+    {
+      "name": "Loft conversions",
+      "description": "Turning the unused loft into a bedroom, home office or living space, from design to the finished space."
+    }
+  ],
+  "quoteCheck": {
+    "name": "Quote Check",
+    "description": "For customers who already have a renovation quote (single trade or full-scale, home or business). The customer sends their quote and a few photos of the space, joins a 20-minute WhatsApp video call, and the team explains what is included and flags what is missing, so they can decide whether to go ahead or ask for changes.",
+    "pricing": "Pricing and availability of the Quote Check are not published; the customer can message “QUOTE” on WhatsApp or ask the team. Never state a price."
+  },
+  "serviceArea": {
+    "description": "We cover a 30-mile (48 km) radius from North Finchley, N12 — excluding Central London.",
+    "centre": {
+      "name": "North Finchley, N12",
+      "lat": 51.613,
+      "lng": -0.176
+    },
+    "radiusMiles": 30,
+    "excludes": "Central London",
+    "areasListed": [
+      "Barnet",
+      "Finchley",
+      "Enfield",
+      "Edgware",
+      "Watford",
+      "St Albans",
+      "Potters Bar",
+      "Borehamwood",
+      "Southgate",
+      "Hendon",
+      "Walthamstow",
+      "Hertford",
+      "Luton",
+      "Stevenage",
+      "Brentwood",
+      "Slough",
+      "Bishop's Stortford",
+      "Hitchin",
+      "High Wycombe"
+    ],
+    "note": "If an area is not listed, the customer can send their postcode and the team will confirm whether it is covered."
+  },
+  "process": [
+    "Get in touch: call, WhatsApp or send the form with a few details and photos of the home or business premises.",
+    "Discuss your ideas: the team listens and offers guidance.",
+    "Agree the work: scope is discussed and next steps agreed.",
+    "Renovation and completion, with a 2-year warranty on the work."
+  ],
+  "faq": [
+    {
+      "q": "Do you work with both homes and businesses?",
+      "a": "Yes. Om & Sky Limited carries out full-scale renovations for both domestic and commercial clients."
+    },
+    {
+      "q": "Which services do you offer?",
+      "a": "Kitchen installations, bathroom installations, interior decorating, painting, flooring, carpentry, plumbing, electrical works, gas works and loft conversions."
+    },
+    {
+      "q": "How do I request a quote?",
+      "a": "Call, message on WhatsApp or use the contact form. Tell us about the project and include a few photos of the space if you can."
+    },
+    {
+      "q": "Can you check a renovation quote I already have?",
+      "a": "Yes. Send your renovation quote and a few photos of the space. On a 20-minute WhatsApp video call the team explains what is included, flags what is missing and helps you decide whether to go ahead or ask for changes. Message “QUOTE” on WhatsApp for pricing and availability."
+    },
+    {
+      "q": "Do you offer a warranty?",
+      "a": "Yes. A 2-year warranty on our work. Please discuss the warranty terms with the team before the project begins."
+    },
+    {
+      "q": "When can I contact you?",
+      "a": "The contact line is available 24/7. Email, WhatsApp and the contact form are also available."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "A 30-mile (48 km) radius from North Finchley, N12 — excluding Central London. Areas include Barnet, Finchley, Enfield, Edgware, Watford, St Albans, Potters Bar, Borehamwood, Southgate, Hendon, Walthamstow, Hertford, Luton, Stevenage, Brentwood, Slough, Bishop's Stortford, Hitchin and High Wycombe. Send your postcode and the team will confirm."
+    },
+    {
+      "q": "How long does a renovation take?",
+      "a": "It depends on the size of the project and the work involved. The team discusses the expected timeframe when planning the renovation."
+    }
+  ],
+  "neverSay": [
+    "Never mention MyBuilder or any review platform; say “feedback from real customers”.",
+    "Never invent prices, quotes, discounts, start dates, availability, timeframes, Gas Safe registration numbers, insurance, accreditations, addresses or promises.",
+    "Never claim a booking or appointment is confirmed."
+  ]
+}
