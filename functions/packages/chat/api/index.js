@@ -16,6 +16,7 @@ const DEFAULT_ORIGINS = [
   'https://omskybuiltright.co.uk',
   'https://www.omskybuiltright.co.uk',
   'https://omsky-demo-enxfv.ondigitalocean.app',
+  'https://omsky-chat-preview-dpbkw.ondigitalocean.app',
   'http://localhost:8000',
   'http://127.0.0.1:8000'
 ];
